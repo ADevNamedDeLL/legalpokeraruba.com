@@ -2,7 +2,7 @@
 
 # Legal Poker Aruba
 
-Archived reconstruction of the Hey Nanny Nanny page captured on June 7, 2014.
+Archived reconstruction of the Legal Poker Aruba page captured on June 7, 2014.
 
 **Click <a href="https://adevnameddell.github.io/legalpokeraruba.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
