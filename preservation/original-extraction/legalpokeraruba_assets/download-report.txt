@@ -1,0 +1,8 @@
+Wayback timestamp: 20140607073649
+Total assets found: 49
+Downloaded this run: 12
+Already in output folder: 37
+Failed requests: 0
+CSS files processed: 0
+Elapsed seconds: 90.3
+

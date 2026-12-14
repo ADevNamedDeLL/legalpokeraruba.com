@@ -1,0 +1,58 @@
+@CHARSET "UTF-8";
+
+div#show_nav_2013 div#show_nav_container ul#sub_main,
+div#show_nav_2013 div#show_nav_container div#dd_container_more ul,
+div#show_nav_2013 div#show_nav_container div#dd_container_0 ul,
+div#show_nav_2013 div#show_nav_container div#dd_container_1 ul,
+div#show_nav_2013 div#show_nav_container div#dd_container_2 ul,
+div#show_nav_2013 div#show_nav_container div#dd_container_3 ul,
+div#show_nav_2013 ul#social_container { margin:0 !important; padding:0 !important; }
+
+.wf-active .sub_nav_font { font-family:'Maven Pro'; }
+
+div#show_nav_2013 { position:relative; }
+div#show_nav_2013 div#show_nav_container { width:980px; height:60px; z-index:99; position:relative; }
+
+
+div#show_nav_2013 div#show_nav_title { padding:0px 20px 0 35px; float:left; height:60px; display:block; line-height:14px; font-size:14px; text-align:left; display:table; text-decoration:none; }
+div#show_nav_2013 div#show_nav_title a#home { display:table-cell; vertical-align:middle; min-width:125px; color:#ffffff; text-decoration:none; }
+
+div#show_nav_2013 li.show_nav_btn { float:left; height:60px; min-width:89px; font-size:16px; color:#ffffff; line-height:60px; vertical-align:middle; font-weight:700; position:relative; list-style-type:none; padding:0px 1px; }
+div#show_nav_2013 li.show_nav_btn img.divider { position:absolute; right:0; top:0; }
+div#show_nav_2013 li.show_nav_btn img.arrow { float:left; padding-right:20px; }
+div#show_nav_2013 li.show_nav_btn a.main, div#show_nav_2013 li.show_nav_btn a#main_w_drop { color:#ffffff; display:block; padding:0 20px 0 20px; text-decoration:none; text-align:center; }
+div#show_nav_2013 li.show_nav_btn a#main_w_drop { padding:0 9px 0 20px; float:left; }
+div#show_nav_2013 li.show_nav_btn:hover { padding-left:0; padding-right:0; }
+/*div#show_nav_2013 li#show_nav_btn:hover img#_1, div#show_nav_2013 li#show_nav_btn:hover img#_2, div#show_nav_2013 li#show_nav_btn:hover img#_3, div#show_nav_2013 li#show_nav_btn:hover img#_4, div#show_nav_2013 li#show_nav_btn:hover img#_5, div#show_nav_2013 li.nav_on img { display:none; } */
+
+div#show_nav_2013 ul#social_container { float:right; display:block; padding-left:11px; padding-right:13px; margin:0; position:relative; list-style-type:none; }
+div#show_nav_2013 ul#social_container a { width:100%; height:100%; display:block; }
+div#show_nav_2013 li#social_btn_fb { float:left; width:37px; height:60px; background:url("/web/20140608104136im_/http://wwwimage.cbsstatic.com/assets/images/2013/site/show_nav/social_icons.png") no-repeat scroll 13px 22px transparent; }
+div#show_nav_2013 li#social_btn_tw { float:left; width:51px; height:60px; background:url("/web/20140608104136im_/http://wwwimage.cbsstatic.com/assets/images/2013/site/show_nav/social_icons.png") no-repeat scroll -26px 22px transparent; }
+div#show_nav_2013 li#social_btn_g { float:left; width:52px; height:60px; background:url("/web/20140608104136im_/http://wwwimage.cbsstatic.com/assets/images/2013/site/show_nav/social_icons.png") no-repeat scroll -79px 22px transparent; }
+
+div#show_nav_2013 div#drop_down { padding:13px 0px 13px 0px; width:224px; position:absolute; top:60px; left:0px; }
+div#show_nav_2013 div#dd_container_more { display:none; position:relative;}
+div#show_nav_2013 div#drop_down ul#container { padding:13px 0px 13px 0px; }
+div#show_nav_2013 div#drop_down ul#container li#si_container { padding-bottom:5px; list-style-type:none; width:224px; }
+div#show_nav_2013 div#drop_down ul#container li#si_container a {  line-height:20px; padding-top:0px; padding-bottom:0px; color:#ffffff; width:224px; font-size:16px; font-weight:700; display:block; text-decoration:none; text-align:left; }
+div#show_nav_2013 div#drop_down ul#container li#si_container a div { padding:1px 19px 2px 19px }
+
+.accordion > ol { z-index:1 !important }
+
+/*
+     FILE ARCHIVED ON 10:41:36 Jun 08, 2014 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 22:57:15 Dec 14, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.552
+  load_resource: 1259.736 (2)
+  Locations.resolve: 105.73 (2)
+  PetaboxLoader3.datanode: 1152.219 (2)
+  revisit.resolve: 74.41
+*/
