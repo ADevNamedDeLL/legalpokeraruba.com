@@ -14,7 +14,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 - `assets/` — local copies of the captured CBS stylesheets, page artwork, backgrounds, and navigation graphics.
 - `preservation/original-extraction/` — original Wayback source, extracted files, asset download report, and Wayback state data.
 
-## Run locally
+## Or Run locally
 
 From this directory, run:
 
